@@ -1,0 +1,185 @@
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e5]:
+      - heading "React Component Generator" [level=1] [ref=e7]
+      - generic [ref=e9]:
+        - generic [ref=e52]:
+          - generic [ref=e53]:
+            - generic [ref=e56]: "Create a pricing card component with three tiers: Free, Pro, and Enterprise. Include features list, price, and a CTA button for each tier."
+            - img [ref=e59]
+          - generic [ref=e80]:
+            - img [ref=e83]
+            - generic [ref=e88]:
+              - generic [ref=e91]: Creating App.jsx
+              - separator [ref=e92]
+              - generic [ref=e95]: Creating PricingCard.jsx
+              - separator [ref=e96]
+              - generic [ref=e97]:
+                - paragraph [ref=e98]: "Done! Created a pricing card component with three tiers. The Pro tier is highlighted as \"Most Popular\" with a distinct blue gradient. Each card includes:"
+                - list [ref=e99]:
+                  - listitem [ref=e100]: Tier name and description
+                  - listitem [ref=e101]: Price display
+                  - listitem [ref=e102]: Feature list with checkmark icons
+                  - listitem [ref=e103]: Customizable CTA button with different styles
+                  - listitem [ref=e104]: Hover scale effect for interactivity
+        - generic [ref=e19]:
+          - textbox "Describe the React component you want to create..." [ref=e20]
+          - button [disabled] [ref=e21]:
+            - img [ref=e22]
+    - separator [ref=e25]
+    - generic [ref=e27]:
+      - generic [ref=e28]:
+        - tablist [ref=e30]:
+          - tab "Preview" [ref=e31]
+          - tab "Code" [active] [selected] [ref=e32]
+        - generic [ref=e33]:
+          - button "Sign In" [ref=e34]
+          - button "Sign Up" [ref=e35]
+      - generic [ref=e105]:
+        - generic [ref=e111]:
+          - generic [ref=e112]:
+            - generic [ref=e113] [cursor=pointer]:
+              - img [ref=e114]
+              - img [ref=e116]
+              - generic [ref=e118]: components
+            - generic [ref=e121] [cursor=pointer]:
+              - img [ref=e122]
+              - generic [ref=e127]: PricingCard.jsx
+          - generic [ref=e129] [cursor=pointer]:
+            - img [ref=e130]
+            - generic [ref=e135]: App.jsx
+        - separator [ref=e136]
+        - code [ref=e141]:
+          - generic [ref=e142]:
+            - generic [ref=e144]:
+              - generic [ref=e147]: "1"
+              - generic [ref=e149]: "2"
+              - generic [ref=e150]:
+                - generic [ref=e151] [cursor=pointer]: 
+                - generic [ref=e152]: "3"
+              - generic [ref=e153]:
+                - generic [ref=e154] [cursor=pointer]: 
+                - generic [ref=e155]: "4"
+              - generic [ref=e156]:
+                - generic [ref=e157] [cursor=pointer]: 
+                - generic [ref=e158]: "5"
+              - generic [ref=e160]:
+                - generic [ref=e161] [cursor=pointer]: 
+                - generic [ref=e162]: "6"
+              - generic [ref=e163]:
+                - generic [ref=e164] [cursor=pointer]: 
+                - generic [ref=e165]: "7"
+              - generic [ref=e167]: "8"
+              - generic [ref=e171]: "9"
+              - generic [ref=e175]: "10"
+              - generic [ref=e177]: "11"
+              - generic [ref=e178]:
+                - generic [ref=e179] [cursor=pointer]: 
+                - generic [ref=e180]: "12"
+              - generic [ref=e181]:
+                - generic [ref=e182] [cursor=pointer]: 
+                - generic [ref=e183]: "13"
+              - generic [ref=e185]: "14"
+              - generic [ref=e187]: "15"
+              - generic [ref=e189]: "16"
+              - generic [ref=e190]:
+                - generic [ref=e191] [cursor=pointer]: 
+                - generic [ref=e192]: "17"
+              - generic [ref=e194]: "18"
+              - generic [ref=e196]: "19"
+              - generic [ref=e198]: "20"
+              - generic [ref=e200]: "21"
+              - generic [ref=e202]: "22"
+              - generic [ref=e204]: "23"
+              - generic [ref=e206]: "24"
+              - generic [ref=e208]: "25"
+              - generic [ref=e210]: "26"
+              - generic [ref=e212]: "27"
+              - generic [ref=e213]:
+                - generic [ref=e214] [cursor=pointer]: 
+                - generic [ref=e215]: "28"
+              - generic [ref=e217]: "29"
+              - generic [ref=e219]: "30"
+              - generic [ref=e221]: "31"
+              - generic [ref=e223]: "32"
+              - generic [ref=e224]:
+                - generic [ref=e225] [cursor=pointer]: 
+                - generic [ref=e226]: "33"
+              - generic [ref=e228]: "34"
+              - generic [ref=e230]: "35"
+              - generic [ref=e232]: "36"
+              - generic [ref=e234]: "37"
+              - generic [ref=e236]: "38"
+              - generic [ref=e238]: "39"
+              - generic [ref=e240]: "40"
+              - generic [ref=e242]: "41"
+              - generic [ref=e244]: "42"
+              - generic [ref=e246]: "43"
+              - generic [ref=e248]: "44"
+              - generic [ref=e250]: "45"
+              - generic [ref=e251]:
+                - generic [ref=e252] [cursor=pointer]: 
+                - generic [ref=e253]: "46"
+              - generic [ref=e255]: "47"
+              - generic [ref=e257]: "48"
+              - generic [ref=e259]: "49"
+              - generic [ref=e260]:
+                - generic [ref=e261] [cursor=pointer]: 
+                - generic [ref=e262]: "50"
+            - generic [ref=e606]:
+              - generic [ref=e608]: import PricingCard from '@/components/PricingCard';
+              - generic [ref=e611]: "export default function App() {"
+              - generic [ref=e613]: return (
+              - generic [ref=e615]: <div className="min-h-screen bg-gradient-to-br
+              - generic [ref=e617]: from-slate-900 to-slate-800 py-12 px-4">
+              - generic [ref=e619]: <div className="max-w-7xl mx-auto">
+              - generic [ref=e621]: <div className="text-center mb-12">
+              - generic [ref=e623]: <h1 className="text-4xl font-bold
+              - generic [ref=e625]: text-white mb-4">Simple, Transparent
+              - generic [ref=e627]: Pricing</h1>
+              - generic [ref=e629]: <p className="text-xl
+              - generic [ref=e631]: text-slate-300">Choose the perfect plan for
+              - generic [ref=e633]: your needs</p>
+              - generic [ref=e635]: </div>
+              - generic [ref=e639]: <div className="grid md:grid-cols-3 gap-8">
+              - generic [ref=e641]: <PricingCard
+              - generic [ref=e643]: tier="Free"
+              - generic [ref=e645]: price="$0"
+              - generic [ref=e647]: description="Perfect for getting started"
+              - generic [ref=e649]: "features={["
+              - generic [ref=e651]: "'Up to 5 projects',"
+              - generic [ref=e653]: "'1 GB storage',"
+              - generic [ref=e655]: "'Basic support',"
+              - generic [ref=e657]: "'Community access',"
+              - generic [ref=e659]: "'Core features'"
+              - generic [ref=e661]: "]}"
+              - generic [ref=e663]: buttonText="Get Started"
+              - generic [ref=e665]: buttonVariant="secondary"
+              - generic [ref=e667]: />
+              - generic [ref=e671]: <PricingCard
+              - generic [ref=e673]: tier="Pro"
+              - generic [ref=e675]: price="$29"
+              - generic [ref=e677]: period="/month"
+              - generic [ref=e679]: description="Best for growing teams"
+              - generic [ref=e681]: "features={["
+              - generic [ref=e683]: "'Unlimited projects',"
+              - generic [ref=e685]: "'100 GB storage',"
+              - generic [ref=e687]: "'Priority support',"
+              - generic [ref=e689]: "'Advanced analytics',"
+              - generic [ref=e691]: "'Custom integrations',"
+              - generic [ref=e693]: "'Team collaboration'"
+              - generic [ref=e695]: "]}"
+              - generic [ref=e697]: buttonText="Start Free Trial"
+              - generic [ref=e699]: buttonVariant="primary"
+              - generic [ref=e701]: "highlighted={true}"
+              - generic [ref=e703]: />
+              - generic [ref=e707]: <PricingCard
+              - generic [ref=e709]: tier="Enterprise"
+              - generic [ref=e711]: price="Custom"
+              - generic [ref=e713]: description="For large-scale operations"
+              - generic [ref=e715]: "features={["
+            - textbox "Editor content" [ref=e717]
+  - alert [ref=e46]
+  - generic [ref=e718]:
+    - alert
+    - alert
